@@ -86,6 +86,22 @@
       "download": "themes/christmas-live.zip",
       "preview": "previews/christmas-live.webp",
       "size": 131373
+    },
+    {
+      "id": "lapis-copper",
+      "version": 1,
+      "name": {
+        "en": "Lapis & Copper",
+        "ar": "لازورد ونحاس"
+      },
+      "author": "Coptic Launcher",
+      "layout": "Cobalto",
+      "day": true,
+      "accent": "#D98E5B",
+      "background": "#0B1420",
+      "download": "themes/lapis-copper.zip",
+      "preview": "previews/lapis-copper.webp",
+      "size": 717
     }
   ]
 }

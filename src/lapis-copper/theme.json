@@ -1,0 +1,109 @@
+{
+  "format": 1,
+  "id": "lapis-copper",
+  "version": 1,
+  "name": {
+    "en": "Lapis & Copper",
+    "ar": "لازورد ونحاس"
+  },
+  "author": "Coptic Launcher",
+  "layout": "Cobalto",
+  "dark": {
+    "background": "#0B1420",
+    "surface": "#121F30",
+    "surfaceRaised": "#1A2B40",
+    "outline": "#2C4560",
+    "accent": "#D98E5B",
+    "accentMuted": "#6E4A33",
+    "onBackground": "#F2EBDD",
+    "onSurfaceMuted": "#A9B6C6",
+    "danger": "#FF8FA8",
+    "panelDeep": "#142438",
+    "ornamentLight": "#F2C29E",
+    "ornamentDark": "#8A4F2A",
+    "glow": [
+      "#D98E5B",
+      "#2D5C9A"
+    ]
+  },
+  "day": {
+    "background": "#EEF2F7",
+    "surface": "#F9FBFD",
+    "surfaceRaised": "#E1E8F0",
+    "outline": "#B4C2D2",
+    "accent": "#9A4F1E",
+    "accentMuted": "#D4A585",
+    "onBackground": "#0F1A28",
+    "onSurfaceMuted": "#4C5D70",
+    "danger": "#C0264A",
+    "panelDeep": "#DCE5EE",
+    "ornamentLight": "#F4E3D6",
+    "ornamentDark": "#B9764A",
+    "glow": [
+      "#E8B58F",
+      "#9DB8DA"
+    ]
+  },
+  "home": {
+    "pages": {
+      "Ornate": [
+        {
+          "widget": "Header",
+          "x": 0,
+          "y": 0,
+          "w": 12,
+          "h": 1
+        },
+        {
+          "widget": "Speedometer",
+          "x": 0,
+          "y": 1,
+          "w": 4,
+          "h": 4
+        },
+        {
+          "widget": "Map",
+          "x": 4,
+          "y": 1,
+          "w": 4,
+          "h": 4
+        },
+        {
+          "widget": "CopticCalendar",
+          "x": 8,
+          "y": 1,
+          "w": 4,
+          "h": 2
+        },
+        {
+          "widget": "Agpeya",
+          "x": 8,
+          "y": 3,
+          "w": 4,
+          "h": 2
+        },
+        {
+          "widget": "Vehicle",
+          "x": 0,
+          "y": 5,
+          "w": 4,
+          "h": 3
+        },
+        {
+          "widget": "Media",
+          "x": 4,
+          "y": 5,
+          "w": 4,
+          "h": 3
+        },
+        {
+          "widget": "Shortcuts",
+          "x": 8,
+          "y": 5,
+          "w": 4,
+          "h": 3
+        }
+      ]
+    }
+  }
+}
