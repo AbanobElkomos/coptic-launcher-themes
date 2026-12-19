@@ -102,6 +102,22 @@
       "download": "themes/lapis-copper.zip",
       "preview": "previews/lapis-copper.webp",
       "size": 717
+    },
+    {
+      "id": "santa-night",
+      "version": 1,
+      "name": {
+        "en": "Santa's Night",
+        "ar": "ليلة بابا نويل"
+      },
+      "author": "Coptic Launcher",
+      "layout": "Ornate",
+      "day": true,
+      "accent": "#FF6B5B",
+      "background": "#0B1322",
+      "download": "themes/santa-night.zip",
+      "preview": "previews/santa-night.webp",
+      "size": 140863
     }
   ]
 }
